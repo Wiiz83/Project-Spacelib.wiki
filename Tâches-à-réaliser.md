@@ -1,5 +1,5 @@
 ### SPACELIB V.1 : LE VOYAGE AU TOUT VENANT
-* Effectuer une analyse et une conception comportant DCU et DCL, DSE et diagramme de composants
+* Effectuer une analyse et une conception comportant DCU (Diagramme de Use Case) et DCL (Diagramme de Classes), DSE (Diagramme de Séquences) et diagramme de composants
 * Réalisez l’application d’entreprise
 
 ### SPACELIB V.2 : LE VOYAGE EN TOUTE SERENITE
