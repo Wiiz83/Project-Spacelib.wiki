@@ -1,4 +1,4 @@
-Si un répertoire est vide, git l'ignore. Pour y remédier, il faut créer au moins un fichier (.gitignore par exemple)
+Si un répertoire est vide, git l'ignore. Pour y remédier, il faut créer au moins un fichier dans ces répertoires (.gitignore par exemple)
 
 1. Télécharger la ligne de commande git (ou n'importe quelle CLI bash) :  https://git-scm.com/download/win
 
