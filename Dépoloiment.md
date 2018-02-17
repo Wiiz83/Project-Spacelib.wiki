@@ -1,4 +1,4 @@
-### # Créer la BD : 
+###  Créer la BD : 
 nom = SpacelibDB
 
 login = SpacelibDB
