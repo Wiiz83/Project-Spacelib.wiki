@@ -22,3 +22,5 @@ Gestion des réservations anticipées
 ### v3 + v4.1:
 # SpaceLibTransferts  (Angular - REST - RMI)
  
+# Dépendances : 
+Tous les projets dépendent de **SpaceLibShared **
