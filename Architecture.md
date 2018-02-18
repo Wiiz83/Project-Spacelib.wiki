@@ -1,6 +1,6 @@
 ![](https://image.ibb.co/n6rv1S/Sans_titre.png)
 
-### SpaceLib (Gestion centralisée du SI) : Application d'entreprise = Cœur du projet
+### SpaceLib (Gestion centralisée du SI) : Application d'entreprise
 Définition des classes d'entités, implémentation des services et exposition d'une API REST
 
 ### SpaceLibShared : 
