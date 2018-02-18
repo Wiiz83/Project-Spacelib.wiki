@@ -1,10 +1,14 @@
 ![](https://image.ibb.co/n6rv1S/Sans_titre.png)
 
 ### SpaceLib (Gestion centralisée du SI) : Application d'entreprise
-Définition des classes d'entités, implémentation des services et exposition d'une API REST
+* Spacelib-ejb : Définition des classes d'entités, implémentation des services
+* Spacelib-ear : Configurations pour la génération
+* Spacelib-web : Exposition d'une API REST
 
-### SpaceLibShared : 
-Définition des interfaces des services, exceptions, DTO (data transfer objects) qui sont communs à tous les projets
+### SpaceLibShared : Communs à tous les projets
+* Définition des interfaces des services
+* Exceptions
+* DTO (data transfer objects)
 
 ### SpaceLibAdmin (CLI - RMI)
 * Type : Client lourd 
