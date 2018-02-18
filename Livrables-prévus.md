@@ -1,5 +1,12 @@
 ### SpaceLib (Gestion centralisée du SI) : Application d'entreprise
 * Spacelib-ejb : Définition des classes d'entités, implémentation des services
+  * C'est le back office de la banque
+  * Contient les différents beans d’entité et de service = **composants métiers**
+  * La structure des paquetages (packages java) est la suivante :
+    * entities : contiendra l’ensemble de nos EJB Entity, représentant notre modèle de données persistant
+    * repositories : contiendra l’ensemble de nos EJB Facade d’entités, responsables de la manipulation du modèle de données persistant
+    * business : contiendra nos EJB Session métiers, responsables des traitements métiers de notre application (EJB qui manipulent les EJB Facade)
+    * services : contiendra nos EJB Session exposant nos services métiers selon le rôle des utilisateurs (EJB qui manipulent nos EJB Session métiers)
 * Spacelib-ear : Configurations pour la génération
 * Spacelib-web : Exposition d'une API REST
 
