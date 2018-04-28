@@ -43,3 +43,13 @@
 6. Vérifiez dans l’interface suivante que les informations soient correctes. Pour cette interface comme pour la suivante, il n’est normalement pas nécessaire de changer les informations fournies par l’assistant.
 
 7. Un fichier glassfish-resources.xml doit avoir été créé dans le dossier META-INF de votre projet MIAGEBank-ear (accessible dans le projet sous Netbeans via « Other Sources » -> « application » -> « META-INF »). N’hésitez-pas à consulter (SANS MODIFIER) ce fichier pour votre culture personnelle...
+
+### D. Création des packages de Spacelib 
+
+1. Créer le package "entities" qui contiendra l’ensemble de nos EJB Entity, représentant notre modèle de données persistant
+
+2. Créer le package "repositories" qui contiendra l’ensemble de nos EJB Facade d’entités, responsables de la manipulation du modèle de données persistant
+
+3. Créer le package "business" qui contiendra nos EJB Session métiers, responsables des traitements métiers de notre application (EJB qui manipulent les EJB Facade)
+
+4. Créer le package "services" qui contiendra nos EJB Session exposant nos services métiers selon le rôle des utilisateurs (EJB qui manipulent nos EJB Session métiers)
