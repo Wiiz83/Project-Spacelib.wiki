@@ -8,3 +8,4 @@
 ![](http://www.image-heberg.fr/files/1524946633735123969.png)
 
 2. Demandez à Netbeans la création des modules (projets) EJB (Back Office) et Web (Servlets), ainsi que du module d’assemblage (ear)
+![](http://www.image-heberg.fr/files/15249466691699931889.png)
