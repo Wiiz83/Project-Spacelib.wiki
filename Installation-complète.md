@@ -13,7 +13,7 @@
 2. Demandez à Netbeans la création des modules (projets) EJB (Back Office) et Web (Servlets), ainsi que du module d’assemblage (ear)
 ![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-3.png)
 
-![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-4.png)
+![prout](https://image.noelshack.com/fichiers/2018/17/6/1524948063-4.png)
 
 ![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-5.png)
 
