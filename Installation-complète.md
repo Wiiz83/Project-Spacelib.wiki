@@ -8,10 +8,15 @@
 ### B. Création du projet d’entreprise Spacelib
 
 1. Dans Netbeans, créez un nouveau projet Maven d’application d’entreprise Spacelib : Menu « file » -> « New project » -> « Maven » -> « Enterprise Application ».
-![](http://www.image-heberg.fr/files/1524946633735123969.png)
+![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-2.png)
 
 2. Demandez à Netbeans la création des modules (projets) EJB (Back Office) et Web (Servlets), ainsi que du module d’assemblage (ear)
-![](http://www.image-heberg.fr/files/15249466691699931889.png)
+![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-3.png)
+
+![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-4.png)
+
+![](https://image.noelshack.com/fichiers/2018/17/6/1524948063-5.png)
+
 
 3. Ajoutez l’artefact SpacelibShared comme dépendance du projet Spacelib : par héritage de projets maven, les projets Spacelib-web et Spacelib-ejb auront accès à cette dépendance (n’oubliez pas de compiler une première fois SpacelibShared pour pouvoir l’ajouter comme dépendance). 
 
