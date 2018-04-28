@@ -25,3 +25,21 @@
 ![](https://image.noelshack.com/fichiers/2018/17/6/1524948515-1.png)
 
 2. Choisissez un nom pour votre base de données ainsi qu’un couple user/password pour vous y connecter.
+
+### C. Création du fichier de configuration Glassfish
+
+1. Dans le projet Spacelib-ear, créez une nouvelle source de données (Clic droit sur le projet -> « New... » -> « Glassfish » -> « JDBC Resource »).
+
+2. Demandez à créer un nouveau pool de connexions JDBC.
+
+3. Choisissez le nom JNDI de votre source de données (donc le nom dans l’annuaire du serveur d’application par lequel votre source sera disponible) à votre convenance (le nom doit débuter par « jdbc/ » par respect des standards) puis cliquez sur "Next".
+![](https://image.noelshack.com/fichiers/2018/17/6/1524949478-2.png)
+
+4. Il n’est pas nécessaire d’ajouter des propriétés additionnelles à votre source de données (proposées par l’interface suivante dans l’assistant de création de Netbeans).
+
+5. Concernant votre pool de connexions, donnez-lui également un nom explicite. Choisissez de configurer ce pool automatiquement, d’après la connexion existante par défaut dans Netbeans au SGBD JavaDB.
+![](https://image.noelshack.com/fichiers/2018/17/6/1524949478-3.png)
+
+6. Vérifiez dans l’interface suivante que les informations soient correctes. Pour cette interface comme pour la suivante, il n’est normalement pas nécessaire de changer les informations fournies par l’assistant.
+
+7. Un fichier glassfish-resources.xml doit avoir été créé dans le dossier META-INF de votre projet MIAGEBank-ear (accessible dans le projet sous Netbeans via « Other Sources » -> « application » -> « META-INF »). N’hésitez-pas à consulter (SANS MODIFIER) ce fichier pour votre culture personnelle...
