@@ -130,3 +130,34 @@ Les applications légère (utilisation via les Servlets ou Web Services) vont ê
 Ainsi, créez et codez l’EJB Session de service muni de son interface locale pour les clients finaux.
 
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524992604-14local.png)
+
+### I. Création de l'application web 
+
+1. Ajoutez l’artefact Spacelib-ejb comme une dépendance de votre projet Spacelib-web avec un scope « provided ».
+
+2. Dans "Spacelib-web", créer le webservice souhaité. Pour cela, clic droit sur le dossier "Web Services" -> New -> Web Service. Donnez lui un nom puis cliquez sur "Create Web Service From Existing Session Bean" et sélectionnez le Session Bean métier destiné à exposer les services du futur utilisateur (exemple : "ServicesMecanicienLocal"). Puis cocher l'option "Implement Web Service as Stateless Session Bean".
+
+ATTENTION: Si les méthodes de votre classe de services web peuvent retourner des instances de classes que vous avez vous-même définies (ex. : Position), seuls les attributs possédant un setter seront exposés au client !
+
+img 1
+
+3. Création d'une application web pour les futurs utilisateurs : New Project -> Maven -> Web Application. Donnez lui un nom et laissez le reste par défaut. Ensuite, créer 2 packages "controller" et "model".
+
+4. Dans cette application web, créer web service client. Pour cela, clic droit sur le projet, New -> "Web Service Client". Cliquez sur "Browse" au niveau de "Project" puis sélectionnez le web service créé à l'étape 2. Créer ce web service client dans le package "model".
+
+5. Toujours dans l'application web, créer une nouvelle JSP "index.jsp" à la place de "index.html". Pour cela, clic droit sur le dossier "Web Pages" -> New -> JSP.
+
+6. Toujours dans l'application web, création d'une servlet. Clic droit sur le package "controller" -> New -> "Servlet". Donnez lui un nom et laissez le reste par défaut. Cette servlet sera appelé par une JSP et appelera à son tour un ou plusieurs méthode du web service. Ceci aura pour conséquence la manipulation des entités de notre SI.
+
+7. Dans la JSP, il est possible d'appeler soit directement des méthodes du webservice soit des méthodes de la servlet :
+```java 
+<%
+// méthode de la servlet
+out.println(DebutRevision.getStuff());
+
+// méthode du web service
+WebServicesMecanicien_Service service = new WebServicesMecanicien_Service();
+WebServicesMecanicien port = service.getWebServicesMecanicienPort();
+out.println(port.toto());
+%>
+```
