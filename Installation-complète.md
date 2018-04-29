@@ -139,7 +139,7 @@ Ainsi, créez et codez l’EJB Session de service muni de son interface locale p
 
 ATTENTION: Si les méthodes de votre classe de services web peuvent retourner des instances de classes que vous avez vous-même définies (ex. : Position), seuls les attributs possédant un setter seront exposés au client !
 
-img 1
+![](https://image.noelshack.com/fichiers/2018/17/7/1525006127-1.png)
 
 3. Création d'une application web pour les futurs utilisateurs : New Project -> Maven -> Web Application. Donnez lui un nom et laissez le reste par défaut. Ensuite, créer 2 packages "controller" et "model".
 
