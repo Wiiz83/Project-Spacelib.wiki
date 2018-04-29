@@ -90,3 +90,19 @@ Nous allons créer automatiquement nos squelettes de façades pour chaque entit�
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524991052-10.png)
 
 4. Complétez les classes façades générées afin de supporter vos besoins dans vos traitements métiers (getters/setters, méthodes créditer/débiter sur un compte...). Il ne s’agit pas de réaliser ici les traitements métiers, mais uniquement le support à la persistance.
+
+### G. Création des services métiers
+
+Chaque objet métier sera représenté par un Session Bean (muni de son interface Locale uniquement).
+
+1. Faire un clic droit sur le package "business" de Spacelib-ejb, puis "New" -> "Session Bean" puis cliquez sur "Next"
+![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-11.png)
+
+2. Attention, il y a deux possibilités en fonction du type de client qui va utiliser ce service métier : 
+    - Si l'objet métier est destiné à être utilisé par un client lourd (via RMI) alors l'interface doit être **Remote** et placée dans SpacelibShared :  
+
+![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-13.png)
+
+    - Si l'objet métier est destiné à être utilisé par un client web (via SOAP ou REST) alors l'interface doit être **Local** et placée dans Spacelib-ejb :   
+
+![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-12.png)
