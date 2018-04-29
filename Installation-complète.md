@@ -125,4 +125,8 @@ Cette opération, créera l’interface ServicesAdmin dans le package services d
 
 **Cas d'une exposition pour une application légère (web)**
 
+Les applications légère (utilisation via les Servlets ou Web Services) vont être hébergées dans le projet Spacelib-web, assemblé avec Spacelib-ejb dans Spacelib-ear, et donc déployées sur le même serveur d’applications (même JVM). Il n’est donc pas nécessaire d’utiliser des interfaces « Remote » pour vos EJB de services utilisées par ces applications.
+
+Ainsi, créez et codez l’EJB Session de service muni de son interface locale pour les clients finaux.
+
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524992604-14local.png)
