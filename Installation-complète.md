@@ -53,3 +53,17 @@
 3. Créer le package "business" qui contiendra nos EJB Session métiers, responsables des traitements métiers de notre application (EJB qui manipulent les EJB Facade)
 
 4. Créer le package "services" qui contiendra nos EJB Session exposant nos services métiers selon le rôle des utilisateurs (EJB qui manipulent nos EJB Session métiers)
+
+### E. Entités et modèle de données en BD
+
+2 possibilités : 
+* Concevoir d’abord la BD et la créer en SQL (Cf cours BD) puis créer automatiquement les classe à partir du schéma SQL (Clic droit sur le paquetage où doivent être créer les entités -> « New » -> « Persistence » -> « Entity Classes from Database »)
+* Concevoir d’abord les entités en Java puis générer la BD automatiquement (au déploiement de l’application sur le serveur). Pour cela on va créer des EJB de type Entity (Clic droit sur le paquetage où doivent être créer les entités -> « New » -> « Persistence » -> « Entity Class »), ajouter leurs attributs, les getter/setters et les liens entre entités.
+
+
+
+
+
+
+
+
