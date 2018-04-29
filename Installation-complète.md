@@ -54,7 +54,7 @@
 
 4. Créer le package "services" qui contiendra nos EJB Session exposant nos services métiers selon le rôle des utilisateurs (EJB qui manipulent nos EJB Session métiers)
 
-### E. Entités et modèle de données en BD
+### E. Création des entités et modèle de données en BD
 
 2 possibilités : 
 * Concevoir d’abord la BD et la créer en SQL (Cf cours BD) puis créer automatiquement les classe à partir du schéma SQL (Clic droit sur le paquetage où doivent être créer les entités -> « New » -> « Persistence » -> « Entity Classes from Database »)
@@ -76,6 +76,17 @@
 
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524990370-7.png)
 
+### F. Création des façades des entités
 
+Nous allons créer automatiquement nos squelettes de façades pour chaque entité. Netbeans peut générer les squelettes des façades pour chaque entité.
 
+1. Pour cela : clic droit sur le package où doivent être créés les fichiers -> « New » -> « Session Beans For Entity Classes... ».
 
+2. Via l’assistant, choisissez l’ensemble des entités pour lesquelles générer des façades.
+![](https://image.noelshack.com/fichiers/2018/17/7/1524991052-8.png)
+
+3. Puis choisissez de créer également des interfaces locales pour injecter nos façades dans d’autre EJB du même projet
+![](https://image.noelshack.com/fichiers/2018/17/7/1524991052-9.png)
+![](https://image.noelshack.com/fichiers/2018/17/7/1524991052-10.png)
+
+4. Complétez les classes façades générées afin de supporter vos besoins dans vos traitements métiers (getters/setters, méthodes créditer/débiter sur un compte...). Il ne s’agit pas de réaliser ici les traitements métiers, mais uniquement le support à la persistance.
