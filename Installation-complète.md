@@ -60,20 +60,17 @@
 * Concevoir d’abord la BD et la créer en SQL (Cf cours BD) puis créer automatiquement les classe à partir du schéma SQL (Clic droit sur le paquetage où doivent être créer les entités -> « New » -> « Persistence » -> « Entity Classes from Database »)
 * Concevoir d’abord les entités en Java puis générer la BD automatiquement (au déploiement de l’application sur le serveur). Pour cela on va créer des EJB de type Entity (Clic droit sur le paquetage où doivent être créer les entités -> « New » -> « Persistence » -> « Entity Class »), ajouter leurs attributs, les getter/setters et les liens entre entités.
 
-**Nous choisirons la deuxième possibilité pour notre projet :**
-
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524990370-4.png)
 
-Un assistant s'ouvrira : 
+**Nous choisirons la deuxième possibilité pour notre projet**
 
+1. Saisissez le nom de l'entité
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524990370-5.png)
 
-L’assistant vous propose de lui donner un nom à votre convenance, et vous invite à saisir la source de données définie précédement via son adresse JNDI. Si l’assistant ne vous la propose pas, saisissez-la sous la forme « java:app/{votreNomJNDI} » (ex. : « java:app/jdbc/miageBankDataSource ») **directement dans le champ** !
-
+2. L’assistant vous propose de lui donner un nom à votre convenance, et vous invite à saisir la source de données définie précédement via son adresse JNDI. Si l’assistant ne vous la propose pas, saisissez-la sous la forme « java:app/{votreNomJNDI} » (ex. : « java:app/jdbc/miageBankDataSource ») **directement dans le champ** !
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524990370-6.png)
 
-À ce terme, vous devriez au moins avoir créé l’ensemble de vos EJB entity dans votre projet MIAGEBankejb.
-
+3. À ce terme, vous devriez au moins avoir créé l’ensemble de vos EJB entity dans votre projet MIAGEBankejb.
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524990370-7.png)
 
 
