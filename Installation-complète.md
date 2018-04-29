@@ -108,3 +108,21 @@ Chaque objet métier sera représenté par un Session Bean (muni de son interfac
 * Si l'objet métier est destiné à être utilisé par un client web (via SOAP ou REST) alors l'interface doit être **Local** et placée dans Spacelib-ejb :   
 
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-12.png)
+
+### H. Création de l'exposition des services
+
+Nous allons maintenant développer les classes représentant les services offerts aux consommateurs de service.
+
+**Cas d'une exposition pour une application lourde distante**
+
+Dans ce cas, nous allons utiliser (de façon transparente) RMI pour faire communiquer nos clients avec le serveur d’application hébergeant notre backoffice. Pour ce faire, nous devons exposer notre interface de service comme « Remote ». Cette contrainte impose de partager des éléments entre les projets Client et Serveur, via le projet SpacelibShared.
+
+Sur le même principe que les Session Beans de type « Local », créez les Sessions Bean correspondant aux services exposés au collaborateur et au DAB, en choisissant, pour chacun d’entre eux, la création d’une interface « Remote », à générer dans votre projet SpacelibShared.
+
+![](https://image.noelshack.com/fichiers/2018/17/7/1524992604-14remote.png)
+
+Cette opération, créera l’interface ServicesAdmin dans le package services du projet SpacelibShared mais son implantation dans le package services du projet Spacelib-ejb.
+
+**Cas d'une exposition pour une application légère (web)**
+
+![](https://image.noelshack.com/fichiers/2018/17/7/1524992604-14local.png)
