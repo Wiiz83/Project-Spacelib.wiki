@@ -99,14 +99,6 @@ Chaque objet métier sera représenté par un Session Bean (muni de son interfac
 
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-11.png)
 
-2. Attention, il y a deux possibilités en fonction du type de client qui va utiliser ce service métier : 
-
-* Si l'objet métier est destiné à être utilisé par un client lourd (via RMI) alors l'interface doit être **Remote** et placée dans SpacelibShared :  
-
-![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-13.png)
-
-* Si l'objet métier est destiné à être utilisé par un client web (via SOAP ou REST) alors l'interface doit être **Local** et placée dans Spacelib-ejb :   
-
 ![](https://image.noelshack.com/fichiers/2018/17/7/1524991664-12.png)
 
 ### H. Création de l'exposition des services
